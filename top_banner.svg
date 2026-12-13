@@ -1,6 +1,65 @@
-<svg width="900" height="140" viewBox="0 0 900 140" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="900" height="140" rx="6" fill="#050506" />
-  <rect x="1" y="1" width="898" height="138" rx="5" stroke="#27272a" stroke-width="1.5" />
-  <line x1="0" y1="70" x2="900" y2="70" stroke="#121215" stroke-width="1" />
-  <line x1="450" y1="0" x2="450" y2="140" stroke="#121215" stroke-width="1" />
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="vsc-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <linearGradient id="hand-grad-l" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#18181b" />
+      <stop offset="50%" stop-color="#a1a1aa" />
+      <stop offset="100%" stop-color="#f4f4f5" />
+    </linearGradient>
+    <linearGradient id="hand-grad-r" x1="100%" y1="50%" x2="0%" y2="50%">
+      <stop offset="0%" stop-color="#18181b" />
+      <stop offset="50%" stop-color="#a1a1aa" />
+      <stop offset="100%" stop-color="#f4f4f5" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    @keyframes float-vsc {
+      0%, 100% { transform: translate(450px, 110px) translateY(-5px); }
+      50% { transform: translate(450px, 110px) translateY(5px); }
+    }
+    @keyframes reach-left {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(6px); }
+    }
+    @keyframes reach-right {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-6px); }
+    }
+    @keyframes pulse-ring {
+      0%, 100% { opacity: 0.25; r: 34; }
+      50% { opacity: 0.65; r: 40; }
+    }
+    .vsc-core { animation: float-vsc 3.2s ease-in-out infinite; }
+    .hand-l { animation: reach-left 3.2s ease-in-out infinite; }
+    .hand-r { animation: reach-right 3.2s ease-in-out infinite; }
+    .halo { animation: pulse-ring 3.2s ease-in-out infinite; }
+  </style>
+
+  <rect width="900" height="220" rx="8" fill="#000000" />
+  <rect x="1" y="1" width="898" height="218" rx="7" stroke="#18181b" stroke-width="1.5" />
+
+  <g class="hand-l">
+    <path d="M 0 135 Q 110 95 215 92 Q 265 90 315 102 Q 355 112 392 108 Q 398 112 390 117 Q 352 122 318 117 Q 345 130 370 138 Q 373 143 365 145 Q 335 138 308 128 Q 328 145 348 156 Q 350 161 342 162 Q 315 150 292 136 Q 305 154 318 168 Q 318 173 310 172 Q 285 156 265 138 Q 185 135 0 175 Z" fill="url(#hand-grad-l)" opacity="0.92" />
+    <path d="M 215 92 Q 265 90 315 102 Q 355 112 392 108" stroke="#ffffff" stroke-width="1.2" fill="none" opacity="0.7" />
+  </g>
+
+  <g class="hand-r">
+    <path d="M 900 125 Q 780 95 685 95 Q 630 95 575 105 Q 535 110 506 108 Q 500 112 508 116 Q 542 120 578 116 Q 552 130 528 140 Q 525 145 534 146 Q 565 136 592 126 Q 572 144 554 156 Q 552 161 560 162 Q 588 148 612 134 Q 598 152 586 166 Q 586 171 594 170 Q 620 152 642 135 Q 725 135 900 168 Z" fill="url(#hand-grad-r)" opacity="0.92" />
+    <path d="M 685 95 Q 630 95 575 105 Q 535 110 506 108" stroke="#ffffff" stroke-width="1.2" fill="none" opacity="0.7" />
+  </g>
+
+  <g class="vsc-core" filter="url(#vsc-glow)">
+    <circle cx="0" cy="0" r="36" stroke="#3b82f6" stroke-width="1" stroke-dasharray="4 3" class="halo" />
+    <path d="M 14 -20 L 22 -16 L 22 16 L 14 20 L -4 6 L -15 15 L -20 11 L -9 0 L -20 -11 L -15 -15 L -4 -6 Z" fill="#2563eb" />
+    <path d="M 14 -20 L 22 -16 L 22 16 L 14 20 L 14 -20 Z" fill="#3b82f6" />
+    <path d="M 14 -20 L -4 -6 L 2 0 L 14 -10 Z" fill="#60a5fa" />
+    <path d="M 14 20 L -4 6 L 2 0 L 14 10 Z" fill="#1d4ed8" />
+  </g>
 </svg>
