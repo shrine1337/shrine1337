@@ -1,13 +1,13 @@
-<svg width="850" height="260" viewBox="0 0 850 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="360" viewBox="0 0 900 360" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <filter id="lime-deepfry" x="-15%" y="-15%" width="130%" height="130%">
+    <filter id="mirage-burn" x="-15%" y="-15%" width="130%" height="130%">
       <feTurbulence type="fractalNoise" baseFrequency="0.18" numOctaves="3" seed="16" result="grit" />
       <feGaussianBlur in="SourceGraphic" stdDeviation="2.6" result="soft" />
       <feComposite in="soft" in2="grit" operator="arithmetic" k1="0.8" k2="0.9" k3="0.4" k4="-0.15" result="dirty" />
       <feComponentTransfer in="dirty" result="fried">
-        <feFuncR type="discrete" tableValues="0 0.05 0.25 0.9 1 1"/>
-        <feFuncG type="discrete" tableValues="0 0.15 0.55 1 1 1"/>
-        <feFuncB type="discrete" tableValues="0 0.05 0.2 0.85 1 1"/>
+        <feFuncR type="discrete" tableValues="0 0.05 0.15 0.65 0.95 1"/>
+        <feFuncG type="discrete" tableValues="0 0.15 0.45 1 1 1"/>
+        <feFuncB type="discrete" tableValues="0.05 0.15 0.45 1 1 1"/>
       </feComponentTransfer>
       <feGaussianBlur in="fried" stdDeviation="0.9" result="final-blur" />
       <feMerge>
@@ -16,12 +16,12 @@
       </feMerge>
     </filter>
 
-    <filter id="toxic-bloom">
-      <feGaussianBlur stdDeviation="3" result="blur" />
+    <filter id="acid-bloom">
+      <feGaussianBlur stdDeviation="2.8" result="blur" />
       <feComponentTransfer in="blur" result="glow">
-        <feFuncR type="linear" slope="2.2" intercept="0.15"/>
+        <feFuncR type="linear" slope="1.8" intercept="0.15"/>
         <feFuncG type="linear" slope="4.5" intercept="0.4"/>
-        <feFuncB type="linear" slope="2.0" intercept="0.15"/>
+        <feFuncB type="linear" slope="1.8" intercept="0.15"/>
       </feComponentTransfer>
       <feMerge>
         <feMergeNode in="glow"/>
@@ -31,54 +31,54 @@
   </defs>
 
   <style>
-    .drain-box { fill: #030a05; stroke: #4ade80; stroke-width: 1.5; stroke-dasharray: 6 2 1 2; }
-    .nick-main {
+    .drain-box { fill: #030a04; stroke: #4ade80; stroke-width: 1.5; stroke-dasharray: 6 2 1 2; }
+    .glitch-huge {
       font-family: "Times New Roman", Georgia, serif;
       font-weight: 900;
-      font-size: 64px;
+      font-size: 38px;
       fill: #ffffff;
-      letter-spacing: -3px;
+      letter-spacing: -1px;
     }
-    .nick-shadow {
+    .glitch-shadow {
       font-family: "Times New Roman", Georgia, serif;
       font-weight: 900;
-      font-size: 64px;
+      font-size: 38px;
       fill: #4ade80;
-      letter-spacing: -3px;
+      letter-spacing: -1px;
       opacity: 0.75;
     }
     .alien-txt {
       font-family: serif;
       font-weight: bold;
     }
-    .sys-lime {
+    .sys-acid {
       font-family: "Courier New", monospace;
-      font-size: 12px;
+      font-size: 13px;
       fill: #86efac;
       font-weight: bold;
     }
   </style>
 
-  <rect x="12" y="15" width="530" height="225" class="drain-box" />
-  <rect x="16" y="19" width="522" height="217" stroke="#86efac" stroke-width="0.6" opacity="0.5" />
+  <rect x="12" y="15" width="580" height="325" class="drain-box" />
+  <rect x="16" y="19" width="572" height="317" stroke="#86efac" stroke-width="0.6" opacity="0.5" />
 
-  <circle cx="430" cy="120" r="105" fill="#16a34a" opacity="0.25" filter="url(#toxic-bloom)" />
+  <circle cx="460" cy="175" r="140" fill="#22c55e" opacity="0.2" filter="url(#acid-bloom)" />
 
-  <g transform="translate(22, 22)" filter="url(#lime-deepfry)">
+  <g transform="translate(24, 52) scale(1.25)" filter="url(#mirage-burn)">
     <rect x="5" y="5" width="145" height="205" fill="#040d06" />
-    <path d="M 10 80 Q 35 30 78 55 Q 120 30 145 80 Q 125 110 95 95 L 78 130 L 60 95 Q 30 110 10 80 Z" fill="#86efac" opacity="0.7" />
+    <path d="M 10 80 Q 35 30 78 55 Q 120 30 145 80 Q 125 110 95 95 L 78 130 L 60 95 Q 30 110 10 80 Z" fill="#bbf7d0" opacity="0.7" />
     <path d="M 18 110 Q 45 75 78 90 Q 110 75 138 110 Q 115 145 78 125 Q 40 145 18 110 Z" fill="#ffffff" opacity="0.65" />
-    <ellipse cx="78" cy="105" rx="36" ry="52" fill="#dcfce7" />
+    <ellipse cx="78" cy="105" rx="36" ry="52" fill="#ecfdf5" />
     <ellipse cx="72" cy="95" rx="22" ry="30" fill="#ffffff" />
     <path d="M 38 45 C 32 95, 34 165, 46 195 L 54 130 L 62 75 L 70 92 L 78 68 L 86 94 L 94 74 L 102 135 L 110 195 C 122 165, 124 95, 118 45 C 102 25, 54 25, 38 45 Z" fill="#020503" />
-    <ellipse cx="62" cy="98" rx="11" ry="7" fill="#041208" />
-    <ellipse cx="94" cy="98" rx="11" ry="7" fill="#041208" />
+    <ellipse cx="62" cy="98" rx="11" ry="7" fill="#041207" />
+    <ellipse cx="94" cy="98" rx="11" ry="7" fill="#041207" />
     <circle cx="63" cy="98" r="3.5" fill="#ffffff" />
     <circle cx="93" cy="98" r="3.5" fill="#ffffff" />
     <path d="M 52 106 Q 62 114 71 107" stroke="#14532d" stroke-width="2.5" fill="none" />
     <path d="M 85 107 Q 94 114 104 106" stroke="#14532d" stroke-width="2.5" fill="none" />
     <path d="M 76 105 L 73 122 L 80 123" stroke="#14532d" stroke-width="2" fill="none" />
-    <path d="M 56 136 Q 78 156 100 136 Q 78 144 56 136 Z" fill="#041208" />
+    <path d="M 56 136 Q 78 156 100 136 Q 78 144 56 136 Z" fill="#041207" />
     <path d="M 60 138 Q 78 148 96 138" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="3 1.5" fill="none" />
     <g stroke="#ffffff" stroke-width="3.5" opacity="0.9">
       <line x1="28" y1="20" x2="28" y2="75" />
@@ -92,24 +92,36 @@
     <text x="48" y="175" font-family="serif" font-weight="900" font-size="18" fill="#ffffff" letter-spacing="2">呪霊虚無</text>
   </g>
 
-  <text x="24" y="36" class="sys-lime">† ALOEGARTEN_2014 // MIRAGE // 精神崩壊 // 未知错误 †</text>
-  <text x="24" y="228" class="sys-lime">T-SHIRT_EXTRA_LARGE // ﷽﷽﷽﷽﷽﷽</text>
+  <text x="24" y="38" class="sys-acid">† 0x2014 // MIRAGE_GTB // 精神崩壊 // 未知错误 // ༀ྄ཱིུ྅྆྇ †</text>
+  <text x="24" y="328" class="sys-acid">IN_THIS_BODY_PRISONER // ﷽﷽﷽﷽﷽﷽ // NO_LUCK_0xDEAD</text>
 
-  <text x="190" y="70" class="alien-txt" font-size="18" fill="#bbf7d0" transform="rotate(-2 190 70)">† 警告：現実認識障害 ◈ 呪い ◈ 虚無 †</text>
-  <text x="195" y="198" class="alien-txt" font-size="17" fill="#86efac" transform="rotate(1 195 198)">السراب في الصحراء // 1616 // 脳内ノイズ</text>
+  <text x="225" y="75" class="alien-txt" font-size="20" fill="#bbf7d0" transform="rotate(-2 225 75)">† 警告：現実認識障害 ◈ 幻影 ◈ 虚無 †</text>
+  <text x="220" y="112" class="alien-txt" font-size="19" fill="#86efac" transform="rotate(1 220 112)">سراب في الصحراء // 𒀱𒈙𒐫𒌧𒅃 // 脳内ノイズ</text>
 
-  <g transform="translate(185, 145) scale(1.22, 1.48) rotate(-2)">
-    <text x="-4" y="-3" class="nick-shadow">shrine1337</text>
-    <text x="3" y="3" class="nick-shadow">shrine1337</text>
-    <text x="0" y="0" class="nick-main" filter="url(#toxic-bloom)">shrine1337</text>
+  <g transform="translate(225, 165) scale(1.05, 1.5) rotate(-2)">
+    <text x="-3" y="-2" class="glitch-shadow">N̷O̷T̷ ̷A̷ ̷P̷E̷R̷S̷O̷N̷</text>
+    <text x="3" y="2" class="glitch-shadow">N̷O̷T̷ ̷A̷ ̷P̷E̷R̷S̷O̷N̷</text>
+    <text x="0" y="0" class="glitch-huge" filter="url(#acid-bloom)">N̷O̷T̷ ̷A̷ ̷P̷E̷R̷S̷O̷N̷</text>
   </g>
 
-  <line x1="175" y1="114" x2="670" y2="111" stroke="#4ade80" stroke-width="2" opacity="0.85" />
-  <line x1="200" y1="132" x2="700" y2="136" stroke="#ffffff" stroke-width="2" opacity="0.7" />
+  <g transform="translate(235, 232) scale(1.05, 1.45) rotate(1.5)">
+    <text x="-3" y="-2" class="glitch-shadow">N̷O̷T̷ ̷A̷ ̷G̷H̷O̷S̷T̷</text>
+    <text x="3" y="2" class="glitch-shadow">N̷O̷T̷ ̷A̷ ̷G̷H̷O̷S̷T̷</text>
+    <text x="0" y="0" class="glitch-huge" filter="url(#acid-bloom)">N̷O̷T̷ ̷A̷ ̷G̷H̷O̷S̷T̷</text>
+  </g>
 
-  <text x="560" y="65" class="alien-txt" font-size="26" fill="#dcfce7" filter="url(#toxic-bloom)" transform="rotate(4 560 65)">بويينغ ﷽</text>
-  <text x="565" y="102" class="alien-txt" font-size="20" fill="#86efac" transform="rotate(-3 565 102)">† 助けて 1616 †</text>
-  <text x="555" y="158" class="alien-txt" font-size="22" fill="#bbf7d0" filter="url(#toxic-bloom)" transform="rotate(2 555 158)">系统崩溃 // 虚無</text>
-  <text x="575" y="195" class="sys-lime" font-size="15" fill="#dcfce7">PYONG_0xDEAD</text>
-  <text x="560" y="225" class="alien-txt" font-size="16" fill="#4ade80">𒀱𒈙𒐫𒌧𒅃</text>
+  <text x="225" y="278" class="alien-txt" font-size="18" fill="#4ade80" transform="rotate(-1 225 278)">𒀱𒈙𒐫𒌧𒅃 ﷽﷽﷽﷽ 呪われた記憶 𒀱𒈙𒐫𒌧𒅃</text>
+  <text x="235" y="305" class="sys-acid" font-size="14" fill="#dcfce7">҉R҉A҉N҉D҉O҉M҉_҉C҉H҉A҉R҉A҉C҉T҉E҉R҉_҉S҉E҉L҉E҉C҉T҉</text>
+
+  <line x1="215" y1="145" x2="760" y2="140" stroke="#86efac" stroke-width="1.5" opacity="0.85" />
+  <line x1="220" y1="212" x2="790" y2="218" stroke="#ffffff" stroke-width="2" opacity="0.65" />
+  <line x1="240" y1="255" x2="730" y2="250" stroke="#4ade80" stroke-width="1.5" opacity="0.7" />
+
+  <text x="610" y="65" class="alien-txt" font-size="28" fill="#dcfce7" filter="url(#acid-bloom)" transform="rotate(4 610 65)">سراب ﷽﷽</text>
+  <text x="615" y="108" class="alien-txt" font-size="22" fill="#86efac" transform="rotate(-3 615 108)">† 助けて 2014 †</text>
+  <text x="605" y="168" class="alien-txt" font-size="24" fill="#bbf7d0" filter="url(#acid-bloom)" transform="rotate(2 605 168)">幻影崩壊 // 虚無</text>
+  <text x="620" y="205" class="alien-txt" font-size="20" fill="#4ade80" transform="rotate(-2 620 205)">لا يوجد مخرج ﷽</text>
+  <text x="610" y="245" class="sys-acid" font-size="16" fill="#dcfce7">ERR_0xMIRAGE_404</text>
+  <text x="615" y="285" class="alien-txt" font-size="20" fill="#86efac" filter="url(#acid-bloom)">𒀱𒈙𒐫𒌧𒅃</text>
+  <text x="608" y="322" class="sys-acid" font-size="14" fill="#4ade80">ༀ྄ཱིུ྅྆྇ྈྉྊྋྌ</text>
 </svg>
