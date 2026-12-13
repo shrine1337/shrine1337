@@ -1,4 +1,4 @@
-<svg width="850" height="260" viewBox="0 0 850 260" fill="none" xmlns="http:// www. w3. org /2000/svg">
+<svg width="850" height="260" viewBox="0 0 850 260" fill="none" xmlns="http:// www.w3.org/2000/svg">
   <defs>
     <filter id="overexpose">
       <feGaussianBlur stdDeviation="3.5" result="blur" />
