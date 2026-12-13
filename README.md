@@ -51,7 +51,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://[УДАЛИ_ПРОБЕЛ]https://demolab.com" alt="Typing SVG" />
+  <img src="https://https://demolab.com" alt="Typing SVG" />
 </div>
 
 
