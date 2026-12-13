@@ -1,4 +1,4 @@
-<svg width="650" height="420" viewBox="0 0 650 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="650" height="420" viewBox="0 0 650 420" fill="none" xmlns="http:// www. w3. org /2000/svg">
   <defs>
     <filter id="deep-burn" x="-15%" y="-15%" width="130%" height="130%">
       <feTurbulence type="fractalNoise" baseFrequency="0.18" numOctaves="3" seed="16" result="grit" />
@@ -55,16 +55,16 @@
 
   <circle cx="240" cy="210" r="165" fill="#22c55e" opacity="0.2" filter="url(#acid-bloom)" />
 
-  <text x="18" y="65" class="bg-trash" font-size="14">b̷l̷o̷o̷d̷y̷ ̷d̷o̷u̷b̷t̷s̷ // 𒀱𒈙𒐫𒌧𒅃 // g̷o̷t̷h̷v̷i̷o̷l̷e̷n̷c̷e̷ // ﷽﷽﷽﷽﷽</text>
-  <text x="18" y="95" class="bg-trash" font-size="13">警告：現実認識障害 ◈ 血の疑念 ◈ شكوك دموية ◈ ༀ྄ཱིུ྅྆྇ྈྉྊྋྌ</text>
+  <text x="18" y="65" class="bg-trash" font-size="14">0x80040154 // 𒀱𒈙𒐫𒌧𒅃 // SYSTEM_DECAY // ﷽﷽﷽﷽﷽</text>
+  <text x="18" y="95" class="bg-trash" font-size="13">警告：現実認識障害 ◈ 精神崩壊 ◈ خطأ فادح ◈ ༀ྄ཱིུ྅྆྇ྈྉྊྋྌ</text>
   <text x="18" y="125" class="bg-trash" font-size="15">0x000000_ERR // 呪われた記憶 // ﷽﷽﷽﷽ // SYSTEM_CORRUPTED</text>
-  <text x="18" y="155" class="bg-trash" font-size="13">𒀱𒈙𒐫𒌧𒅃 ҉B҉L҉O҉O҉D҉Y҉_҉D҉O҉U҉B҉T҉S҉ 𒀱𒈙𒐫𒌧𒅃 精神崩壊 ◈ 虚無</text>
-  <text x="18" y="185" class="bg-trash" font-size="14">c̷o̷r̷r̷u̷p̷t̷e̷d̷_̷m̷e̷m̷o̷r̷y̷_̷d̷u̷m̷p̷ // عنف قوطي // 0xDEAD0000</text>
+  <text x="18" y="155" class="bg-trash" font-size="13">𒀱𒈙𒐫𒌧𒅃 ҉F҉A҉T҉A҉L҉_҉E҉X҉C҉E҉P҉T҉I҉O҉N҉ 𒀱𒈙𒐫𒌧𒅃 脳内ノイズ ◈ 虚無</text>
+  <text x="18" y="185" class="bg-trash" font-size="14">c̷o̷r̷r̷u̷p̷t̷e̷d̷_̷m̷e̷m̷o̷r̷y̷_̷d̷u̷m̷p̷ // الشيطان في الكود // 0xDEAD0000</text>
   <text x="18" y="215" class="bg-trash" font-size="15">﷽﷽﷽﷽﷽﷽﷽﷽ 𒀱𒈙𒐫𒌧𒅃 ༀ྄ཱིུ྅྆྇ྈྉྊྋྌ ﷽﷽﷽﷽﷽﷽﷽﷽</text>
-  <text x="18" y="245" class="bg-trash" font-size="13">g̷o̷t̷h̷v̷i̷o̷l̷e̷n̷c̷e̷ // 誰か助けて // 全てが偽物 // 0x80040154 // 幻影</text>
-  <text x="18" y="275" class="bg-trash" font-size="14">҉G҉O҉T҉H҉V҉I҉O҉L҉E҉N҉C҉E҉ ░▒▓█ 𒀱𒈙𒐫𒌧𒅃 █▓▒░ الظلام يبتلع كل شيء</text>
+  <text x="18" y="245" class="bg-trash" font-size="13">n̷u̷l̷l̷_̷r̷e̷f̷e̷r̷e̷n̷c̷e̷ // 誰か助けて // 全てが偽物 // 0x80040154 // 幻影</text>
+  <text x="18" y="275" class="bg-trash" font-size="14">҉S҉T҉A҉T҉I҉C҉_҉O҉V҉E҉R҉L҉O҉A҉D҉ ░▒▓█ 𒀱𒈙𒐫𒌧𒅃 █▓▒░ الظلام يبتلع كل شيء</text>
   <text x="18" y="305" class="bg-trash" font-size="13">n̷o̷_̷s̷i̷g̷n̷a̷l̷_̷f̷o̷u̷n̷d̷ // ﷽﷽﷽﷽ // 無意味な存在 // 接続拒否</text>
-  <text x="18" y="335" class="bg-trash" font-size="15">𒀱𒈙𒐫𒌧𒅃 b̷l̷o̷o̷d̷y̷ ̷d̷o̷u̷b̷t̷s̷ 𒀱𒈙𒐫𒌧𒅃 ༀ྄ཱིུ྅྆྇ྈྉྊྋྌ</text>
+  <text x="18" y="335" class="bg-trash" font-size="15">𒀱𒈙𒐫𒌧𒅃 s̷e̷g̷m̷e̷n̷t̷a̷t̷i̷o̷n̷_̷f̷a̷u̷l̷t̷ 𒀱𒈙𒐫𒌧𒅃 ༀ྄ཱིུ྅྆྇ྈྉྊྋྌ</text>
   <text x="18" y="365" class="bg-trash" font-size="13">f̷a̷t̷a̷l̷_̷e̷x̷c̷e̷p̷t̷i̷o̷n̷_̷0̷x̷0̷0̷ // 逃げ場なし // 致命错误 // ﷽﷽﷽</text>
 
   <g transform="translate(125, 48) scale(1.48)" filter="url(#deep-burn)">
@@ -95,21 +95,21 @@
     <text x="48" y="175" font-family="serif" font-weight="900" font-size="18" fill="#ffffff" letter-spacing="2">呪霊虚無</text>
   </g>
 
-  <text x="35" y="110" class="alien-txt" font-size="16" fill="#dcfce7" filter="url(#acid-bloom)" transform="rotate(-4 35 110)">b̷l̷o̷o̷d̷y̷ ̷d̷o̷u̷b̷t̷s̷</text>
-  <text x="330" y="140" class="alien-txt" font-size="16" fill="#bbf7d0" filter="url(#acid-bloom)" transform="rotate(3 330 140)">g̷o̷t̷h̷v̷i̷o̷l̷e̷n̷c̷e̷</text>
-  <text x="45" y="295" class="alien-txt" font-size="15" fill="#86efac" transform="rotate(2 45 295)">† 血の疑念 ◈ 虚無 †</text>
-  <text x="315" y="310" class="alien-txt" font-size="15" fill="#dcfce7" transform="rotate(-3 315 310)">شكوك دموية ﷽</text>
+  <text x="35" y="110" class="alien-txt" font-size="16" fill="#dcfce7" filter="url(#acid-bloom)" transform="rotate(-4 35 110)">s̷y̷s̷t̷e̷m̷_̷d̷e̷c̷a̷y̷</text>
+  <text x="330" y="140" class="alien-txt" font-size="16" fill="#bbf7d0" filter="url(#acid-bloom)" transform="rotate(3 330 140)">0xDEAD_VOID</text>
+  <text x="45" y="295" class="alien-txt" font-size="15" fill="#86efac" transform="rotate(2 45 295)">† 精神崩壊 ◈ 虚無 †</text>
+  <text x="315" y="310" class="alien-txt" font-size="15" fill="#dcfce7" transform="rotate(-3 315 310)">خطأ فادح ﷽</text>
 
   <line x1="25" y1="165" x2="625" y2="160" stroke="#86efac" stroke-width="1.5" opacity="0.8" />
   <line x1="40" y1="255" x2="640" y2="262" stroke="#ffffff" stroke-width="1.5" opacity="0.6" />
 
-  <text x="20" y="38" class="sys-acid">† 0x0000 // BLOODY_DOUBTS // 精神崩壊 // 未知错误 // ༀ྄ཱིུ྅྆྇ †</text>
-  <text x="20" y="388" class="sys-acid">GOTHVIOLENCE_SYS // ﷽﷽﷽﷽﷽ // NULL_POINTER</text>
+  <text x="20" y="38" class="sys-acid">† 0x0000 // SYSTEM_DECAY // 精神崩壊 // 未知错误 // ༀ྄ཱིུ྅྆྇ †</text>
+  <text x="20" y="388" class="sys-acid">CORRUPTED_NODE // ﷽﷽﷽﷽﷽ // NULL_POINTER</text>
 
-  <text x="480" y="70" class="alien-txt" font-size="22" fill="#dcfce7" filter="url(#acid-bloom)" transform="rotate(4 480 70)">عنف قوطي ﷽</text>
-  <text x="485" y="115" class="alien-txt" font-size="17" fill="#86efac" transform="rotate(-3 485 115)">† b̷l̷o̷o̷d̷y̷ ̷d̷o̷u̷b̷t̷s̷ †</text>
-  <text x="478" y="185" class="alien-txt" font-size="19" fill="#bbf7d0" filter="url(#acid-bloom)" transform="rotate(2 478 185)">血の疑念 // 虚無</text>
-  <text x="488" y="225" class="alien-txt" font-size="17" fill="#4ade80" transform="rotate(-2 488 225)">g̷o̷t̷h̷v̷i̷o̷l̷e̷n̷c̷e̷ ﷽</text>
+  <text x="480" y="70" class="alien-txt" font-size="22" fill="#dcfce7" filter="url(#acid-bloom)" transform="rotate(4 480 70)">خطأ فادح ﷽</text>
+  <text x="485" y="115" class="alien-txt" font-size="17" fill="#86efac" transform="rotate(-3 485 115)">† 0x80040154 †</text>
+  <text x="478" y="185" class="alien-txt" font-size="19" fill="#bbf7d0" filter="url(#acid-bloom)" transform="rotate(2 478 185)">精神崩壊 // 虚無</text>
+  <text x="488" y="225" class="alien-txt" font-size="17" fill="#4ade80" transform="rotate(-2 488 225)">n̷u̷l̷l̷_̷v̷o̷i̷d̷ ﷽</text>
   <text x="482" y="275" class="sys-acid" font-size="13" fill="#dcfce7">ERR_0x0000_NULL</text>
   <text x="485" y="320" class="alien-txt" font-size="18" fill="#86efac" filter="url(#acid-bloom)">𒀱𒈙𒐫𒌧𒅃</text>
   <text x="480" y="365" class="sys-acid" font-size="12" fill="#4ade80">ༀ྄ཱིུ྅྆྇ྈྉྊྋྌ</text>
