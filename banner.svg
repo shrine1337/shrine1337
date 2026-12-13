@@ -75,7 +75,7 @@
   <g transform="translate(188, 145) scale(1.15, 1.45) rotate(-2)">
     <text x="-4" y="-3" class="rus-blood">шрайн1337</text>
     <text x="3" y="3" class="rus-blood">шрайн1337</text>
-    <text x="0" y="0" class="rus-main" filter="url(#creepypasta)">шрайн1337</text>
+    <text x="0" y="0" class="rus-main" filter="url(#creepypasta)">shrine1337</text>
   </g>
 
   <line x1="180" y1="115" x2="660" y2="112" stroke="#cc0000" stroke-width="2.5" />
