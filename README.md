@@ -51,10 +51,9 @@
 <br/>
 
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://demolab.com" alt="Typing SVG" />
-  </a>
+  <img src="https://[УДАЛИ_ПРОБЕЛ]https://demolab.com" alt="Typing SVG" />
 </div>
+
 
 
 <div align="center">
