@@ -16,12 +16,12 @@
       </feMerge>
     </filter>
 
-    <filter id="drain-bloom">
-      <feGaussianBlur stdDeviation="3" result="blur" />
+    <filter id="ice-bloom">
+      <feGaussianBlur stdDeviation="2.8" result="blur" />
       <feComponentTransfer in="blur" result="glow">
-        <feFuncR type="linear" slope="2.2" intercept="0.15"/>
-        <feFuncG type="linear" slope="2.8" intercept="0.25"/>
-        <feFuncB type="linear" slope="4.5" intercept="0.4"/>
+        <feFuncR type="linear" slope="2.0" intercept="0.2"/>
+        <feFuncG type="linear" slope="2.6" intercept="0.3"/>
+        <feFuncB type="linear" slope="4.2" intercept="0.45"/>
       </feComponentTransfer>
       <feMerge>
         <feMergeNode in="glow"/>
@@ -31,7 +31,7 @@
   </defs>
 
   <style>
-    .drain-box { fill: #020409; stroke: #4da6ff; stroke-width: 1.5; stroke-dasharray: 6 2 1 2; }
+    .drain-box { fill: #030712; stroke: #3b82f6; stroke-width: 1.5; stroke-dasharray: 6 2 1 2; }
     .nick-main {
       font-family: "Times New Roman", Georgia, serif;
       font-weight: 900;
@@ -39,21 +39,13 @@
       fill: #ffffff;
       letter-spacing: -3px;
     }
-    .nick-cyan {
+    .nick-shadow {
       font-family: "Times New Roman", Georgia, serif;
       font-weight: 900;
       font-size: 64px;
-      fill: #00e5ff;
+      fill: #60a5fa;
       letter-spacing: -3px;
-      opacity: 0.85;
-    }
-    .nick-violet {
-      font-family: "Times New Roman", Georgia, serif;
-      font-weight: 900;
-      font-size: 64px;
-      fill: #b366ff;
-      letter-spacing: -3px;
-      opacity: 0.85;
+      opacity: 0.7;
     }
     .alien-txt {
       font-family: serif;
@@ -62,71 +54,62 @@
     .sys-ice {
       font-family: "Courier New", monospace;
       font-size: 12px;
-      fill: #80d4ff;
+      fill: #93c5fd;
       font-weight: bold;
     }
   </style>
 
   <rect x="12" y="15" width="530" height="225" class="drain-box" />
-  <rect x="16" y="19" width="522" height="217" stroke="#b366ff" stroke-width="0.8" opacity="0.6" />
+  <rect x="16" y="19" width="522" height="217" stroke="#60a5fa" stroke-width="0.6" opacity="0.5" />
 
-  <circle cx="430" cy="120" r="105" fill="#7a00ff" opacity="0.22" filter="url(#drain-bloom)" />
+  <circle cx="430" cy="120" r="105" fill="#1d4ed8" opacity="0.22" filter="url(#ice-bloom)" />
 
   <g transform="translate(22, 22)" filter="url(#yab-deepfry)">
     <rect x="5" y="5" width="145" height="205" fill="#050814" />
-    
     <path d="M 10 80 Q 35 30 78 55 Q 120 30 145 80 Q 125 110 95 95 L 78 130 L 60 95 Q 30 110 10 80 Z" fill="#a8d5ff" opacity="0.7" />
     <path d="M 18 110 Q 45 75 78 90 Q 110 75 138 110 Q 115 145 78 125 Q 40 145 18 110 Z" fill="#ffffff" opacity="0.6" />
-
     <ellipse cx="78" cy="105" rx="36" ry="52" fill="#e6f5ff" />
     <ellipse cx="72" cy="95" rx="22" ry="30" fill="#ffffff" />
-
     <path d="M 38 45 C 32 95, 34 165, 46 195 L 54 130 L 62 75 L 70 92 L 78 68 L 86 94 L 94 74 L 102 135 L 110 195 C 122 165, 124 95, 118 45 C 102 25, 54 25, 38 45 Z" fill="#020308" />
-
     <ellipse cx="62" cy="98" rx="11" ry="7" fill="#050a18" />
     <ellipse cx="94" cy="98" rx="11" ry="7" fill="#050a18" />
     <circle cx="63" cy="98" r="3.5" fill="#ffffff" />
     <circle cx="93" cy="98" r="3.5" fill="#ffffff" />
     <path d="M 52 106 Q 62 114 71 107" stroke="#1a2b4c" stroke-width="2.5" fill="none" />
     <path d="M 85 107 Q 94 114 104 106" stroke="#1a2b4c" stroke-width="2.5" fill="none" />
-
     <path d="M 76 105 L 73 122 L 80 123" stroke="#1a2b4c" stroke-width="2" fill="none" />
-
     <path d="M 56 136 Q 78 156 100 136 Q 78 144 56 136 Z" fill="#050814" />
     <path d="M 60 138 Q 78 148 96 138" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="3 1.5" fill="none" />
-
     <g stroke="#ffffff" stroke-width="3.5" opacity="0.9">
       <line x1="28" y1="20" x2="28" y2="75" />
       <line x1="14" y1="36" x2="42" y2="36" />
       <line x1="128" y1="125" x2="128" y2="185" />
       <line x1="112" y1="145" x2="144" y2="145" />
     </g>
-
     <circle cx="115" cy="55" r="18" stroke="#ffffff" stroke-width="2" fill="none" />
     <line x1="115" y1="30" x2="115" y2="80" stroke="#ffffff" stroke-width="1.5" />
     <line x1="90" y1="55" x2="140" y2="55" stroke="#ffffff" stroke-width="1.5" />
-
     <text x="48" y="175" font-family="serif" font-weight="900" font-size="18" fill="#ffffff" letter-spacing="2">呪霊虚無</text>
   </g>
 
-  <text x="24" y="36" class="sys-ice">† 0x1616 // DRAIN_SOUL // 精神崩壊 // 未知错误 †</text>
-  <text x="24" y="228" class="sys-ice">AZEROY_404 // ﷽﷽﷽﷽﷽﷽ // NO_REALITY</text>
+  <text x="24" y="36" class="sys-ice">† 0x1616 // MIRAGE // 精神崩壊 // 未知错误 †</text>
+  <text x="24" y="228" class="sys-ice">IN_THIS_BODY_PRISONER // ﷽﷽﷽﷽﷽﷽</text>
 
-  <text x="190" y="70" class="alien-txt" font-size="19" fill="#00e5ff" transform="rotate(-2 190 70)">† 警告：現実認識障害 ◈ 呪い ◈ 虚無 †</text>
-  <text x="195" y="198" class="alien-txt" font-size="18" fill="#cc99ff" transform="rotate(1 195 198)">الشيطان في الكود // 1616 // 脳内ノイズ</text>
+  <text x="190" y="70" class="alien-txt" font-size="18" fill="#bae6fd" transform="rotate(-2 190 70)">† 警告：現実認識障害 ◈ 呪い ◈ 虚無 †</text>
+  <text x="195" y="198" class="alien-txt" font-size="17" fill="#93c5fd" transform="rotate(1 195 198)">الشيطان في الكود // 1616 // 脳内ノイズ</text>
 
   <g transform="translate(185, 145) scale(1.22, 1.48) rotate(-2)">
-    <text x="-4" y="-3" class="nick-violet">shrine1337</text>
-    <text x="4" y="3" class="nick-cyan">shrine1337</text>
-    <text x="0" y="0" class="nick-main" filter="url(#drain-bloom)">shrine1337</text>
+    <text x="-4" y="-3" class="nick-shadow">shrine1337</text>
+    <text x="3" y="3" class="nick-shadow">shrine1337</text>
+    <text x="0" y="0" class="nick-main" filter="url(#ice-bloom)">shrine1337</text>
   </g>
 
-  <line x1="175" y1="114" x2="670" y2="111" stroke="#00e5ff" stroke-width="2" />
-  <line x1="200" y1="132" x2="700" y2="136" stroke="#b366ff" stroke-width="2.5" />
+  <line x1="175" y1="114" x2="670" y2="111" stroke="#93c5fd" stroke-width="1.5" opacity="0.8" />
+  <line x1="200" y1="132" x2="700" y2="136" stroke="#ffffff" stroke-width="2" opacity="0.6" />
 
-  <text x="560" y="65" class="alien-txt" font-size="28" fill="#00e5ff" filter="url(#drain-bloom)" transform="rotate(4 560 65)">بويينغ ﷽</text>
-  <text x="565" y="102" class="alien-txt" font-size="21" fill="#ffffff" transform="rotate(-3 565 102)">† 助けて 1616 †</text>
-  <text x="555" y="158" class="alien-txt" font-size="24" fill="#cc99ff" filter="url(#drain-bloom)" transform="rotate(2 555 158)">系统崩溃 // 虚無</text>
-  <text x="575" y="195" class="sys-ice" font-size="15" fill="#66ffff">ERR_0xDEAD</text>
-  <text x="560" y="225" class="alien-txt" font-size="16" fill="#99ccff">𒀱𒈙𒐫𒌧𒅃</text>
+  <text x="560" y="65" class="alien-txt" font-size="26" fill="#e0f2fe" filter="url(#ice-bloom)" transform="rotate(4 560 65)">بويينغ ﷽</text>
+  <text x="565" y="102" class="alien-txt" font-size="20" fill="#93c5fd" transform="rotate(-3 565 102)">† 助けて 1616 †</text>
+  <text x="555" y="158" class="alien-txt" font-size="22" fill="#bae6fd" filter="url(#ice-bloom)" transform="rotate(2 555 158)">系统崩溃 // 虚無</text>
+  <text x="575" y="195" class="sys-ice" font-size="15" fill="#e0f2fe">ERR_0xDEAD</text>
+  <text x="560" y="225" class="alien-txt" font-size="16" fill="#60a5fa">𒀱𒈙𒐫𒌧𒅃</text>
 </svg>
