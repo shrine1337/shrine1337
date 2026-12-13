@@ -1,4 +1,4 @@
-<svg width="900" height="360" viewBox="0 0 900 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="650" height="420" viewBox="0 0 650 420" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <filter id="mirage-burn" x="-15%" y="-15%" width="130%" height="130%">
       <feTurbulence type="fractalNoise" baseFrequency="0.18" numOctaves="3" seed="16" result="grit" />
@@ -32,19 +32,19 @@
 
   <style>
     .drain-box { fill: #030a04; stroke: #4ade80; stroke-width: 1.5; stroke-dasharray: 6 2 1 2; }
-    .glitch-huge {
+    .gv-main {
       font-family: "Times New Roman", Georgia, serif;
       font-weight: 900;
-      font-size: 38px;
+      font-size: 36px;
       fill: #ffffff;
-      letter-spacing: -1px;
+      letter-spacing: -1.5px;
     }
-    .glitch-shadow {
+    .gv-shadow {
       font-family: "Times New Roman", Georgia, serif;
       font-weight: 900;
-      font-size: 38px;
+      font-size: 36px;
       fill: #4ade80;
-      letter-spacing: -1px;
+      letter-spacing: -1.5px;
       opacity: 0.75;
     }
     .alien-txt {
@@ -53,18 +53,18 @@
     }
     .sys-acid {
       font-family: "Courier New", monospace;
-      font-size: 13px;
+      font-size: 11px;
       fill: #86efac;
       font-weight: bold;
     }
   </style>
 
-  <rect x="12" y="15" width="580" height="325" class="drain-box" />
-  <rect x="16" y="19" width="572" height="317" stroke="#86efac" stroke-width="0.6" opacity="0.5" />
+  <rect x="10" y="15" width="440" height="385" class="drain-box" />
+  <rect x="14" y="19" width="432" height="377" stroke="#86efac" stroke-width="0.6" opacity="0.5" />
 
-  <circle cx="460" cy="175" r="140" fill="#22c55e" opacity="0.2" filter="url(#acid-bloom)" />
+  <circle cx="330" cy="210" r="140" fill="#22c55e" opacity="0.2" filter="url(#acid-bloom)" />
 
-  <g transform="translate(24, 52) scale(1.25)" filter="url(#mirage-burn)">
+  <g transform="translate(18, 55) scale(1.35)" filter="url(#mirage-burn)">
     <rect x="5" y="5" width="145" height="205" fill="#040d06" />
     <path d="M 10 80 Q 35 30 78 55 Q 120 30 145 80 Q 125 110 95 95 L 78 130 L 60 95 Q 30 110 10 80 Z" fill="#bbf7d0" opacity="0.7" />
     <path d="M 18 110 Q 45 75 78 90 Q 110 75 138 110 Q 115 145 78 125 Q 40 145 18 110 Z" fill="#ffffff" opacity="0.65" />
@@ -92,36 +92,36 @@
     <text x="48" y="175" font-family="serif" font-weight="900" font-size="18" fill="#ffffff" letter-spacing="2">呪霊虚無</text>
   </g>
 
-  <text x="24" y="38" class="sys-acid">† 0x2014 // MIRAGE_GTB // 精神崩壊 // 未知错误 // ༀ྄ཱིུ྅྆྇ †</text>
-  <text x="24" y="328" class="sys-acid">IN_THIS_BODY_PRISONER // ﷽﷽﷽﷽﷽﷽ // NO_LUCK_0xDEAD</text>
+  <text x="20" y="38" class="sys-acid">† 0x0000 // BLOODY_DOUBTS // 精神崩壊 // 未知错误 †</text>
+  <text x="20" y="386" class="sys-acid">GOTHVIOLENCE_ARCHIVE // ﷽﷽﷽﷽﷽ // NO_REALITY</text>
 
-  <text x="225" y="75" class="alien-txt" font-size="20" fill="#bbf7d0" transform="rotate(-2 225 75)">† 警告：現実認識障害 ◈ 幻影 ◈ 虚無 †</text>
-  <text x="220" y="112" class="alien-txt" font-size="19" fill="#86efac" transform="rotate(1 220 112)">سراب في الصحراء // 𒀱𒈙𒐫𒌧𒅃 // 脳内ノイズ</text>
+  <text x="225" y="80" class="alien-txt" font-size="16" fill="#bbf7d0" transform="rotate(-2 225 80)">† 警告：現実認識障害 ◈ 血の疑念 ◈ 虚無 †</text>
+  <text x="220" y="115" class="alien-txt" font-size="15" fill="#86efac" transform="rotate(1 220 115)">شكوك دموية // 𒀱𒈙𒐫𒌧𒅃 // 脳内ノイズ</text>
 
-  <g transform="translate(225, 165) scale(1.05, 1.5) rotate(-2)">
-    <text x="-3" y="-2" class="glitch-shadow">N̷O̷T̷ ̷A̷ ̷P̷E̷R̷S̷O̷N̷</text>
-    <text x="3" y="2" class="glitch-shadow">N̷O̷T̷ ̷A̷ ̷P̷E̷R̷S̷O̷N̷</text>
-    <text x="0" y="0" class="glitch-huge" filter="url(#acid-bloom)">N̷O̷T̷ ̷A̷ ̷P̷E̷R̷S̷O̷N̷</text>
+  <g transform="translate(225, 175) scale(1.0, 1.65) rotate(-2)">
+    <text x="-3" y="-2" class="gv-shadow">b̷l̷o̷o̷d̷y̷ ̷d̷o̷u̷b̷t̷s̷</text>
+    <text x="3" y="2" class="gv-shadow">b̷l̷o̷o̷d̷y̷ ̷d̷o̷u̷b̷t̷s̷</text>
+    <text x="0" y="0" class="gv-main" filter="url(#acid-bloom)">b̷l̷o̷o̷d̷y̷ ̷d̷o̷u̷b̷t̷s̷</text>
   </g>
 
-  <g transform="translate(235, 232) scale(1.05, 1.45) rotate(1.5)">
-    <text x="-3" y="-2" class="glitch-shadow">N̷O̷T̷ ̷A̷ ̷G̷H̷O̷S̷T̷</text>
-    <text x="3" y="2" class="glitch-shadow">N̷O̷T̷ ̷A̷ ̷G̷H̷O̷S̷T̷</text>
-    <text x="0" y="0" class="glitch-huge" filter="url(#acid-bloom)">N̷O̷T̷ ̷A̷ ̷G̷H̷O̷S̷T̷</text>
+  <g transform="translate(230, 255) scale(1.02, 1.6) rotate(1.5)">
+    <text x="-3" y="-2" class="gv-shadow">g̷o̷t̷h̷v̷i̷o̷l̷e̷n̷c̷e̷</text>
+    <text x="3" y="2" class="gv-shadow">g̷o̷t̷h̷v̷i̷o̷l̷e̷n̷c̷e̷</text>
+    <text x="0" y="0" class="gv-main" filter="url(#acid-bloom)">g̷o̷t̷h̷v̷i̷o̷l̷e̷n̷c̷e̷</text>
   </g>
 
-  <text x="225" y="278" class="alien-txt" font-size="18" fill="#4ade80" transform="rotate(-1 225 278)">𒀱𒈙𒐫𒌧𒅃 ﷽﷽﷽﷽ 呪われた記憶 𒀱𒈙𒐫𒌧𒅃</text>
-  <text x="235" y="305" class="sys-acid" font-size="14" fill="#dcfce7">҉R҉A҉N҉D҉O҉M҉_҉C҉H҉A҉R҉A҉C҉T҉E҉R҉_҉S҉E҉L҉E҉C҉T҉</text>
+  <text x="225" y="305" class="alien-txt" font-size="16" fill="#4ade80" transform="rotate(-1 225 305)">𒀱𒈙𒐫𒌧𒅃 ﷽﷽﷽ 呪われた記憶 𒀱𒈙𒐫</text>
+  <text x="230" y="340" class="sys-acid" font-size="13" fill="#dcfce7">҉B҉L҉O҉O҉D҉Y҉_҉D҉O҉U҉B҉T҉S҉_҉0҉x҉1҉6҉</text>
 
-  <line x1="215" y1="145" x2="760" y2="140" stroke="#86efac" stroke-width="1.5" opacity="0.85" />
-  <line x1="220" y1="212" x2="790" y2="218" stroke="#ffffff" stroke-width="2" opacity="0.65" />
-  <line x1="240" y1="255" x2="730" y2="250" stroke="#4ade80" stroke-width="1.5" opacity="0.7" />
+  <line x1="215" y1="155" x2="610" y2="150" stroke="#86efac" stroke-width="1.5" opacity="0.85" />
+  <line x1="220" y1="235" x2="635" y2="240" stroke="#ffffff" stroke-width="2" opacity="0.65" />
+  <line x1="235" y1="280" x2="590" y2="275" stroke="#4ade80" stroke-width="1.5" opacity="0.7" />
 
-  <text x="610" y="65" class="alien-txt" font-size="28" fill="#dcfce7" filter="url(#acid-bloom)" transform="rotate(4 610 65)">سراب ﷽﷽</text>
-  <text x="615" y="108" class="alien-txt" font-size="22" fill="#86efac" transform="rotate(-3 615 108)">† 助けて 2014 †</text>
-  <text x="605" y="168" class="alien-txt" font-size="24" fill="#bbf7d0" filter="url(#acid-bloom)" transform="rotate(2 605 168)">幻影崩壊 // 虚無</text>
-  <text x="620" y="205" class="alien-txt" font-size="20" fill="#4ade80" transform="rotate(-2 620 205)">لا يوجد مخرج ﷽</text>
-  <text x="610" y="245" class="sys-acid" font-size="16" fill="#dcfce7">ERR_0xMIRAGE_404</text>
-  <text x="615" y="285" class="alien-txt" font-size="20" fill="#86efac" filter="url(#acid-bloom)">𒀱𒈙𒐫𒌧𒅃</text>
-  <text x="608" y="322" class="sys-acid" font-size="14" fill="#4ade80">ༀ྄ཱིུ྅྆྇ྈྉྊྋྌ</text>
+  <text x="460" y="75" class="alien-txt" font-size="24" fill="#dcfce7" filter="url(#acid-bloom)" transform="rotate(4 460 75)">عنف قوطي ﷽</text>
+  <text x="465" y="120" class="alien-txt" font-size="18" fill="#86efac" transform="rotate(-3 465 120)">† 助けて 1616 †</text>
+  <text x="458" y="185" class="alien-txt" font-size="20" fill="#bbf7d0" filter="url(#acid-bloom)" transform="rotate(2 458 185)">血の疑念 // 虚無</text>
+  <text x="468" y="225" class="alien-txt" font-size="18" fill="#4ade80" transform="rotate(-2 468 225)">لا يوجد مخرج ﷽</text>
+  <text x="462" y="270" class="sys-acid" font-size="14" fill="#dcfce7">ERR_0xGOTH_404</text>
+  <text x="465" y="315" class="alien-txt" font-size="18" fill="#86efac" filter="url(#acid-bloom)">𒀱𒈙𒐫𒌧𒅃</text>
+  <text x="460" y="360" class="sys-acid" font-size="13" fill="#4ade80">ༀ྄ཱིུ྅྆྇ྈྉྊྋྌ</text>
 </svg>
