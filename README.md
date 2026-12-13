@@ -45,11 +45,11 @@
 <br/><br/>
 
 <div align="center">
-  <img src="https:// skillicons.dev/icons?i=js,ts,html,css,nodejs,git,github,vscode&perline=4" alt="stack" />
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,nodejs,git,github,vscode&perline=4" alt="stack" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https:// capsule-render.vercel.app/api?type=waving&color=0:050506,100:18181b&height=120&section=footer" width="100%" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050506,100:18181b&height=120&section=footer" width="100%" alt="footer" />
 </div>
