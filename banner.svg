@@ -1,89 +1,98 @@
 <svg width="850" height="260" viewBox="0 0 850 260" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <filter id="creepypasta">
-      <feGaussianBlur stdDeviation="2.2" result="blur" />
-      <feComponentTransfer in="blur" result="burn">
-        <feFuncR type="linear" slope="4.5" intercept="-0.4"/>
-        <feFuncG type="linear" slope="4.5" intercept="-0.4"/>
-        <feFuncB type="linear" slope="4.5" intercept="-0.4"/>
+    <filter id="drain-bloom">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComponentTransfer in="blur" result="glow">
+        <feFuncR type="linear" slope="2.2" intercept="0.15"/>
+        <feFuncG type="linear" slope="2.8" intercept="0.25"/>
+        <feFuncB type="linear" slope="4.5" intercept="0.4"/>
       </feComponentTransfer>
       <feMerge>
-        <feMergeNode in="burn"/>
+        <feMergeNode in="glow"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
+    </filter>
+    <filter id="face-blur">
+      <feGaussianBlur stdDeviation="1.4" />
     </filter>
   </defs>
 
   <style>
-    .bg-dark { fill: #030303; stroke: #8a0000; stroke-width: 2; }
-    .rus-main {
+    .drain-box { fill: #03060c; stroke: #4da6ff; stroke-width: 1.5; stroke-dasharray: 6 2 1 2; }
+    .nick-main {
       font-family: "Times New Roman", Georgia, serif;
       font-weight: 900;
-      font-size: 66px;
+      font-size: 64px;
       fill: #ffffff;
-      letter-spacing: -2px;
+      letter-spacing: -3px;
     }
-    .rus-blood {
+    .nick-cyan {
       font-family: "Times New Roman", Georgia, serif;
       font-weight: 900;
-      font-size: 66px;
-      fill: #cc0000;
-      letter-spacing: -2px;
+      font-size: 64px;
+      fill: #00e5ff;
+      letter-spacing: -3px;
       opacity: 0.85;
     }
-    .rus-sub {
-      font-family: "Courier New", monospace;
-      font-size: 14px;
-      fill: #b30000;
+    .nick-violet {
+      font-family: "Times New Roman", Georgia, serif;
+      font-weight: 900;
+      font-size: 64px;
+      fill: #b366ff;
+      letter-spacing: -3px;
+      opacity: 0.85;
+    }
+    .alien-txt {
+      font-family: serif;
       font-weight: bold;
     }
-    .creep-text {
-      font-family: "Times New Roman", serif;
+    .sys-ice {
+      font-family: "Courier New", monospace;
+      font-size: 12px;
+      fill: #80d4ff;
       font-weight: bold;
-      fill: #ffffff;
     }
   </style>
 
-  <rect x="12" y="15" width="530" height="225" class="bg-dark" />
-  <rect x="16" y="19" width="522" height="217" stroke="#330000" stroke-width="1" />
+  <rect x="12" y="15" width="530" height="225" class="drain-box" />
+  <rect x="16" y="19" width="522" height="217" stroke="#b366ff" stroke-width="0.8" opacity="0.6" />
 
-  <ellipse cx="105" cy="130" rx="85" ry="95" fill="#ffffff" opacity="0.14" filter="url(#creepypasta)" />
-  <circle cx="430" cy="120" r="100" fill="#8a0000" opacity="0.18" filter="url(#creepypasta)" />
+  <ellipse cx="105" cy="130" rx="85" ry="95" fill="#00e5ff" opacity="0.18" filter="url(#drain-bloom)" />
+  <circle cx="430" cy="120" r="105" fill="#7a00ff" opacity="0.22" filter="url(#drain-bloom)" />
 
-  <g transform="translate(22, 25)" filter="url(#creepypasta)">
-    <path d="M 25 180 L 18 90 L 32 35 L 65 12 L 105 10 L 138 35 L 152 95 L 142 185 L 122 140 L 115 65 L 55 65 L 45 145 Z" fill="#0a0a0a" stroke="#1a1a1a" stroke-width="2" />
-    <path d="M 48 55 C 42 95, 52 148, 85 152 C 118 148, 128 95, 122 55 C 115 32, 55 32, 48 55 Z" fill="#f2f2f2" stroke="#cccccc" stroke-width="1.5" />
-    <path d="M 85 78 L 80 105 L 89 105 Z" fill="#111111" />
-    <circle cx="66" cy="76" r="13" fill="#000000" />
-    <circle cx="66" cy="76" r="9" fill="#ffffff" />
-    <circle cx="66" cy="76" r="2.2" fill="#000000" />
-    <circle cx="104" cy="76" r="13" fill="#000000" />
-    <circle cx="104" cy="76" r="9" fill="#ffffff" />
-    <circle cx="104" cy="76" r="2.2" fill="#000000" />
-    <path d="M 52 108 Q 85 148 118 108 Q 85 132 52 108 Z" fill="#660000" stroke="#000000" stroke-width="2" />
-    <path d="M 56 112 Q 85 138 114 112" stroke="#ffffff" stroke-width="3.5" stroke-dasharray="4 2" fill="none" />
-    <path d="M 48 102 L 54 112 M 44 106 L 50 116 M 122 102 L 116 112 M 126 106 L 120 116" stroke="#8a0000" stroke-width="2" />
-    <path d="M 28 45 L 12 115 M 142 45 L 158 115 M 40 20 L 22 75 M 130 20 L 148 75" stroke="#000000" stroke-width="4" />
+  <g transform="translate(22, 25)" filter="url(#face-blur)">
+    <path d="M 22 185 L 15 85 L 30 30 L 65 8 L 108 8 L 142 32 L 155 95 L 145 188 L 122 140 L 114 62 L 54 62 L 44 145 Z" fill="#050811" />
+    <path d="M 48 52 C 42 95, 52 150, 85 154 C 118 150, 128 95, 122 52 C 115 28, 55 28, 48 52 Z" fill="#e6f7ff" filter="url(#drain-bloom)" />
+    <ellipse cx="65" cy="76" rx="14" ry="12" fill="#02040a" />
+    <circle cx="65" cy="76" r="7" fill="#ffffff" />
+    <circle cx="65" cy="76" r="2" fill="#000000" />
+    <ellipse cx="105" cy="76" rx="14" ry="12" fill="#02040a" />
+    <circle cx="105" cy="76" r="7" fill="#ffffff" />
+    <circle cx="105" cy="76" r="2" fill="#000000" />
+    <path d="M 85 80 L 81 104 L 88 104 Z" fill="#0a1020" />
+    <path d="M 48 106 Q 85 152 122 106 Q 85 134 48 106 Z" fill="#050811" />
+    <path d="M 54 111 Q 85 140 116 111" stroke="#ccf2ff" stroke-width="3" stroke-dasharray="3 2" fill="none" />
+    <path d="M 25 40 L 10 120 M 145 40 L 160 120 M 38 15 L 18 80 M 132 15 L 152 80" stroke="#03050a" stroke-width="5" />
   </g>
 
-  <text x="24" y="36" class="rus-sub">† ФАЙЛ_ПОВРЕЖДЕН // 0x1337 // НЕ_СМОТРИ_НАЗАД †</text>
-  <text x="24" y="228" class="rus-sub">ИДИ_СПАТЬ // ИДИ_СПАТЬ // ИДИ_СПАТЬ // 1616</text>
+  <text x="24" y="36" class="sys-ice">† 0x1616 // DRAIN_SOUL // 精神崩壊 // 未知错误 †</text>
+  <text x="24" y="228" class="sys-ice">AZEROY_404 // ﷽﷽﷽﷽﷽﷽ // NO_REALITY</text>
 
-  <text x="195" y="72" class="creep-text" font-size="18" fill="#cc0000" transform="rotate(-2 195 72)">† ОН УЖЕ ВНУТРИ ТВОЕЙ ГОЛОВЫ †</text>
-  <text x="200" y="198" class="creep-text" font-size="16" fill="#888888" transform="rotate(1 200 198)">[ ЗАПИСЬ ОБРЫВАЕТСЯ В 03:33 ]</text>
+  <text x="190" y="70" class="alien-txt" font-size="19" fill="#00e5ff" transform="rotate(-2 190 70)">† 警告：現実認識障害 ◈ 呪い ◈ 虚無 †</text>
+  <text x="195" y="198" class="alien-txt" font-size="18" fill="#cc99ff" transform="rotate(1 195 198)">الشيطان في الكود // 1616 // 脳内ノイズ</text>
 
-  <g transform="translate(188, 145) scale(1.15, 1.45) rotate(-2)">
-    <text x="-4" y="-3" class="rus-blood">шрайн1337</text>
-    <text x="3" y="3" class="rus-blood">шрайн1337</text>
-    <text x="0" y="0" class="rus-main" filter="url(#creepypasta)">shrine1337</text>
+  <g transform="translate(185, 145) scale(1.22, 1.48) rotate(-2)">
+    <text x="-4" y="-3" class="nick-violet">shrine1337</text>
+    <text x="4" y="3" class="nick-cyan">shrine1337</text>
+    <text x="0" y="0" class="nick-main" filter="url(#drain-bloom)">shrine1337</text>
   </g>
 
-  <line x1="180" y1="115" x2="660" y2="112" stroke="#cc0000" stroke-width="2.5" />
-  <line x1="205" y1="132" x2="690" y2="136" stroke="#000000" stroke-width="3" />
+  <line x1="175" y1="114" x2="670" y2="111" stroke="#00e5ff" stroke-width="2" />
+  <line x1="200" y1="132" x2="700" y2="136" stroke="#b366ff" stroke-width="2.5" />
 
-  <text x="560" y="68" class="creep-text" font-size="26" fill="#ff0000" filter="url(#creepypasta)" transform="rotate(4 560 68)">ИДИ СПАТЬ</text>
-  <text x="565" y="105" class="creep-text" font-size="20" fill="#ffffff" transform="rotate(-3 565 105)">† Я ВИЖУ ТЕБЯ †</text>
-  <text x="555" y="158" class="creep-text" font-size="22" fill="#cc0000" filter="url(#creepypasta)" transform="rotate(2 555 158)">НЕТ ВЫХОДА</text>
-  <text x="575" y="195" class="rus-sub" font-size="15">ОШИБКА_0xDEAD</text>
-  <text x="560" y="225" class="creep-text" font-size="16" fill="#666666">﷽﷽﷽﷽﷽</text>
+  <text x="560" y="65" class="alien-txt" font-size="28" fill="#00e5ff" filter="url(#drain-bloom)" transform="rotate(4 560 65)">بويينغ ﷽</text>
+  <text x="565" y="102" class="alien-txt" font-size="21" fill="#ffffff" transform="rotate(-3 565 102)">† 助けて 1616 †</text>
+  <text x="555" y="158" class="alien-txt" font-size="24" fill="#cc99ff" filter="url(#drain-bloom)" transform="rotate(2 555 158)">系统崩溃 // 虚無</text>
+  <text x="575" y="195" class="sys-ice" font-size="15" fill="#66ffff">ERR_0xDEAD</text>
+  <text x="560" y="225" class="alien-txt" font-size="16" fill="#99ccff">𒀱𒈙𒐫𒌧𒅃</text>
 </svg>
