@@ -57,7 +57,9 @@
 
 </div>
 
-
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=shrine1337&theme=darkhub&no-frame=true&no-bg=true&row=1&column=6" alt="trophies" />
+</div>
 
 
 <div align="center">
