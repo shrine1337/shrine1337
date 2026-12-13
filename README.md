@@ -51,8 +51,11 @@
 <br/>
 
 <div align="center">
-  <img src="https://https://demolab.com" alt="Typing SVG" />
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Newbie+in+fronted+developing;Don't+be+angry;I%60m+trying+my+best)](https://git.io/typing-svg)
+
 </div>
+
 
 
 
