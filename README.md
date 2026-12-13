@@ -1,3 +1,9 @@
+<div align="center">
+  <img src="./top_banner.svg" width="100%" alt="top" />
+</div>
+
+<br/>
+
 # 𒀱𒈙𒐫𒌧𒅃 ﷽﷽﷽﷽﷽ 𒀱𒈙𒐫𒌧𒅃 ﷽﷽﷽﷽﷽ 𒀱𒈙𒐫𒌧𒅃
 ### ⸸ 精̴͒͐̽͌̿͆͆̾̈́̑͊͊̓͒̆̋̉̐̏̎͊͂͑̈́̌͛͂͒̐̓̈͝͝神̸͒͂͂̌̿͂͗͂̂́̇̔̽̎̔̆͑̆͆̌͗͑́͒̓̈́̾̓̕͝͝͝͝崩̵͛̿̓͛̒͋̓͛̽̔̋͒͂̿̉͑̔͆̒͌̔̇̔̈́̑̿̾̽͒̕̕̚壊̷͆͑̈́̇͋͆̔͋͆́̉̔̿̓̆̆͆͆͒̎͌̔̒͊̕̚̚̚͝͝͝͝_̸́͌̉͛̒̓͛͛̔̓̔͆͑̿͛͋͆͋͑̿͆͒͊̈́̚̕̕̕͝͝͝͝虚̵͐͋͑̽͌͌͛͋͐́͛̈́͑͒͑̽̔̿͆̽̿͆̔̈́̕̚̚̕̚̚͝͝無̵̿̽̔͑̾̔̿̔̽́͊̿̽́̔̈́́̈́̈́̈́̈́̈́̈́̚̚̚̚̚̚̚͝͝ ⸸ 𓁹 𓂀 𓆣 𓇽 𓋹 𓍿 𓏲 𒀱𒈙𒐫𒌧𒅃 ﷽﷽﷽ ⛧ 𓁹 ⛧ 𒀱𒈙𒐫𒌧𒅃
 
@@ -35,3 +41,15 @@
 لا يوجد مخرج من هنا ﷽﷽﷽ العقل مكسور للأبد ﷽﷽﷽ الشيطان في الكود<br/>
 ░▒▓█ ҉致҉命҉エ҉ラ҉ー҉ █▓▒░ ☠︎ ☣︎ ☢︎ ⸸ ⛧ 𖤐 𓂀 𓁹 𓆣 𓇽 𓋹 𓍿 𓏲 𓆩𓆪 ☠︎ ☣︎ ☢︎ ⸸ ⛧ 𖤐
 </sub>
+
+<br/><br/>
+
+<div align="center">
+  <img src="https:// skillicons.dev/icons?i=js,ts,html,css,nodejs,git,github,vscode&perline=4" alt="stack" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https:// capsule-render.vercel.app/api?type=waving&color=0:050506,100:18181b&height=120&section=footer" width="100%" alt="footer" />
+</div>
