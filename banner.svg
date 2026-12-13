@@ -28,26 +28,16 @@
     }
   </style>
 
-  <!-- Внутренняя рамка, которая меньше самого SVG, чтобы текст вылезал за неё -->
   <rect x="40" y="30" width="680" height="160" class="bg-box" />
-
-  <!-- Полосы "разрыва" рамки справа -->
   <rect x="715" y="75" width="12" height="70" fill="#0d1117" />
   
-  <!-- Слой глитча (красный) -->
   <text x="165" y="128" class="title glitch-red">SHRINE1337</text>
-  
-  <!-- Слой глитча (голубой) -->
   <text x="173" y="132" class="title glitch-cyan">SHRINE1337</text>
-
-  <!-- Основной текст, сильно сдвинутый вправо за пределы внутренней рамки -->
   <text x="169" y="130" class="title">SHRINE1337</text>
 
-  <!-- Подпись внутри рамки -->
   <text x="65" y="65" class="sub">shrine1337 / README.md</text>
   <text x="65" y="170" class="sub">// frontend &amp; web dev</text>
 
-  <!-- Декоративные "осколки" текста, улетающие за правый край -->
   <rect x="730" y="88" width="95" height="6" fill="#e6edf3" opacity="0.8"/>
   <rect x="745" y="102" width="105" height="4" fill="#ff0055" opacity="0.9"/>
   <rect x="725" y="118" width="80" height="8" fill="#00f0ff" opacity="0.8"/>
