@@ -1,11 +1,11 @@
 <svg width="850" height="260" viewBox="0 0 850 260" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <filter id="deepfry">
-      <feGaussianBlur stdDeviation="2.5" result="blur" />
+    <filter id="creepypasta">
+      <feGaussianBlur stdDeviation="2.2" result="blur" />
       <feComponentTransfer in="blur" result="burn">
-        <feFuncR type="linear" slope="4" intercept="-0.3"/>
-        <feFuncG type="linear" slope="4" intercept="-0.3"/>
-        <feFuncB type="linear" slope="4" intercept="-0.3"/>
+        <feFuncR type="linear" slope="4.5" intercept="-0.4"/>
+        <feFuncG type="linear" slope="4.5" intercept="-0.4"/>
+        <feFuncB type="linear" slope="4.5" intercept="-0.4"/>
       </feComponentTransfer>
       <feMerge>
         <feMergeNode in="burn"/>
@@ -15,83 +15,75 @@
   </defs>
 
   <style>
-    .void-bg { fill: #000000; stroke: #ffffff; stroke-width: 1.5; }
-    .seraph-text {
+    .bg-dark { fill: #030303; stroke: #8a0000; stroke-width: 2; }
+    .rus-main {
       font-family: "Times New Roman", Georgia, serif;
       font-weight: 900;
-      font-size: 62px;
+      font-size: 66px;
       fill: #ffffff;
-      letter-spacing: -3px;
+      letter-spacing: -2px;
     }
-    .seraph-ghost {
+    .rus-blood {
       font-family: "Times New Roman", Georgia, serif;
       font-weight: 900;
-      font-size: 62px;
-      fill: #ff0000;
-      letter-spacing: -3px;
-      opacity: 0.75;
+      font-size: 66px;
+      fill: #cc0000;
+      letter-spacing: -2px;
+      opacity: 0.85;
     }
-    .seraph-ghost2 {
-      font-family: "Times New Roman", Georgia, serif;
-      font-weight: 900;
-      font-size: 62px;
-      fill: #0000ff;
-      letter-spacing: -3px;
-      opacity: 0.75;
-    }
-    .schizo-sub {
+    .rus-sub {
       font-family: "Courier New", monospace;
-      font-size: 13px;
-      fill: #ffffff;
+      font-size: 14px;
+      fill: #b30000;
       font-weight: bold;
     }
-    .curse {
-      font-family: serif;
-      fill: #ffffff;
+    .creep-text {
+      font-family: "Times New Roman", serif;
       font-weight: bold;
+      fill: #ffffff;
     }
   </style>
 
-  <rect x="12" y="18" width="540" height="215" class="void-bg" />
-  <rect x="16" y="22" width="532" height="207" stroke="#ffffff" stroke-width="0.5" stroke-dasharray="2 4" />
+  <rect x="12" y="15" width="530" height="225" class="bg-dark" />
+  <rect x="16" y="19" width="522" height="217" stroke="#330000" stroke-width="1" />
 
-  <ellipse cx="115" cy="125" rx="75" ry="85" fill="#ffffff" opacity="0.18" filter="url(#deepfry)" />
-  <circle cx="440" cy="115" r="95" fill="#ffffff" opacity="0.15" filter="url(#deepfry)" />
+  <ellipse cx="105" cy="130" rx="85" ry="95" fill="#ffffff" opacity="0.14" filter="url(#creepypasta)" />
+  <circle cx="430" cy="120" r="100" fill="#8a0000" opacity="0.18" filter="url(#creepypasta)" />
 
-  <g transform="translate(35, 35)" filter="url(#deepfry)">
-    <path d="M 80 10 L 84 40 L 115 20 L 92 50 L 135 55 L 95 70 L 130 105 L 88 85 L 95 145 L 75 90 L 55 150 L 65 88 L 20 110 L 58 72 L 15 58 L 60 52 L 35 18 L 70 42 Z" fill="#ffffff" opacity="0.9"/>
-    <ellipse cx="77" cy="65" rx="26" ry="14" fill="#000000" stroke="#ffffff" stroke-width="2.5"/>
-    <circle cx="77" cy="65" r="9" fill="#ffffff"/>
-    <circle cx="77" cy="65" r="3.5" fill="#000000"/>
-    <path d="M 45 110 Q 77 135 110 110 Q 77 120 45 110 Z" fill="#000000" stroke="#ffffff" stroke-width="1.5"/>
-    <line x1="60" y1="112" x2="60" y2="122" stroke="#ffffff" stroke-width="1.5"/>
-    <line x1="77" y1="114" x2="77" y2="125" stroke="#ffffff" stroke-width="1.5"/>
-    <line x1="94" y1="112" x2="94" y2="122" stroke="#ffffff" stroke-width="1.5"/>
-    <circle cx="35" cy="45" r="6" fill="#000000" stroke="#ffffff" stroke-width="1.5"/>
-    <circle cx="35" cy="45" r="2" fill="#ffffff"/>
-    <circle cx="118" cy="42" r="7" fill="#000000" stroke="#ffffff" stroke-width="1.5"/>
-    <circle cx="118" cy="42" r="2.5" fill="#ffffff"/>
+  <g transform="translate(22, 25)" filter="url(#creepypasta)">
+    <path d="M 25 180 L 18 90 L 32 35 L 65 12 L 105 10 L 138 35 L 152 95 L 142 185 L 122 140 L 115 65 L 55 65 L 45 145 Z" fill="#0a0a0a" stroke="#1a1a1a" stroke-width="2" />
+    <path d="M 48 55 C 42 95, 52 148, 85 152 C 118 148, 128 95, 122 55 C 115 32, 55 32, 48 55 Z" fill="#f2f2f2" stroke="#cccccc" stroke-width="1.5" />
+    <path d="M 85 78 L 80 105 L 89 105 Z" fill="#111111" />
+    <circle cx="66" cy="76" r="13" fill="#000000" />
+    <circle cx="66" cy="76" r="9" fill="#ffffff" />
+    <circle cx="66" cy="76" r="2.2" fill="#000000" />
+    <circle cx="104" cy="76" r="13" fill="#000000" />
+    <circle cx="104" cy="76" r="9" fill="#ffffff" />
+    <circle cx="104" cy="76" r="2.2" fill="#000000" />
+    <path d="M 52 108 Q 85 148 118 108 Q 85 132 52 108 Z" fill="#660000" stroke="#000000" stroke-width="2" />
+    <path d="M 56 112 Q 85 138 114 112" stroke="#ffffff" stroke-width="3.5" stroke-dasharray="4 2" fill="none" />
+    <path d="M 48 102 L 54 112 M 44 106 L 50 116 M 122 102 L 116 112 M 126 106 L 120 116" stroke="#8a0000" stroke-width="2" />
+    <path d="M 28 45 L 12 115 M 142 45 L 158 115 M 40 20 L 22 75 M 130 20 L 148 75" stroke="#000000" stroke-width="4" />
   </g>
 
-  <text x="22" y="38" class="schizo-sub">††† 0x000000_ERR // NO_FLESH_LEFT // 精神病院 †††</text>
-  <text x="22" y="220" class="schizo-sub">AZEROY_WARD_16 // ﷽﷽﷽﷽﷽﷽ // DO_NOT_WAKE_UP</text>
+  <text x="24" y="36" class="rus-sub">† ФАЙЛ_ПОВРЕЖДЕН // 0x1337 // НЕ_СМОТРИ_НАЗАД †</text>
+  <text x="24" y="228" class="rus-sub">ИДИ_СПАТЬ // ИДИ_СПАТЬ // ИДИ_СПАТЬ // 1616</text>
 
-  <text x="190" y="75" class="curse" font-size="19" transform="rotate(2 190 75)">警告：現実認識障害 ◈ 呪い ◈ 死</text>
-  <text x="195" y="192" class="curse" font-size="18" fill="#ff0000" transform="rotate(-2 195 192)">الشيطان في رأسي // 1616 // 脳破壊</text>
+  <text x="195" y="72" class="creep-text" font-size="18" fill="#cc0000" transform="rotate(-2 195 72)">† ОН УЖЕ ВНУТРИ ТВОЕЙ ГОЛОВЫ †</text>
+  <text x="200" y="198" class="creep-text" font-size="16" fill="#888888" transform="rotate(1 200 198)">[ ЗАПИСЬ ОБРЫВАЕТСЯ В 03:33 ]</text>
 
-  <g transform="translate(185, 142) scale(1.25, 1.45) rotate(-2)">
-    <text x="-4" y="-3" class="seraph-ghost">shrine1337</text>
-    <text x="4" y="3" class="seraph-ghost2">shrine1337</text>
-    <text x="0" y="0" class="seraph-text" filter="url(#deepfry)">shrine1337</text>
+  <g transform="translate(188, 145) scale(1.15, 1.45) rotate(-2)">
+    <text x="-4" y="-3" class="rus-blood">шрайн1337</text>
+    <text x="3" y="3" class="rus-blood">шрайн1337</text>
+    <text x="0" y="0" class="rus-main" filter="url(#creepypasta)">шрайн1337</text>
   </g>
 
-  <rect x="180" y="108" width="440" height="3" fill="#000000" />
-  <rect x="210" y="126" width="470" height="4" fill="#ffffff" />
-  <rect x="195" y="138" width="420" height="2" fill="#ff0000" />
+  <line x1="180" y1="115" x2="660" y2="112" stroke="#cc0000" stroke-width="2.5" />
+  <line x1="205" y1="132" x2="690" y2="136" stroke="#000000" stroke-width="3" />
 
-  <text x="575" y="65" class="curse" font-size="28" filter="url(#deepfry)" transform="rotate(-6 575 65)">بويينغ ﷽</text>
-  <text x="580" y="110" class="curse" font-size="22" fill="#ff0000" transform="rotate(4 580 110)">† 1616 † 助けて</text>
-  <text x="570" y="158" class="curse" font-size="25" filter="url(#deepfry)" transform="rotate(-3 570 158)">NO_SIGNAL // 虚無</text>
-  <text x="590" y="195" class="schizo-sub" font-size="15">ERR_404_SOUL</text>
-  <text x="565" y="222" class="curse" font-size="16" fill="#888888">𒀱𒈙𒐫𒌧𒅃</text>
+  <text x="560" y="68" class="creep-text" font-size="26" fill="#ff0000" filter="url(#creepypasta)" transform="rotate(4 560 68)">ИДИ СПАТЬ</text>
+  <text x="565" y="105" class="creep-text" font-size="20" fill="#ffffff" transform="rotate(-3 565 105)">† Я ВИЖУ ТЕБЯ †</text>
+  <text x="555" y="158" class="creep-text" font-size="22" fill="#cc0000" filter="url(#creepypasta)" transform="rotate(2 555 158)">НЕТ ВЫХОДА</text>
+  <text x="575" y="195" class="rus-sub" font-size="15">ОШИБКА_0xDEAD</text>
+  <text x="560" y="225" class="creep-text" font-size="16" fill="#666666">﷽﷽﷽﷽﷽</text>
 </svg>
