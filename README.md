@@ -49,7 +49,13 @@
 </div>
 
 <br/>
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Newbie+in+fronted+developing;Don't+be+angry;I%60m+trying+my+best)](https://git.io/typing-svg)
+
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://demolab.com" alt="Typing SVG" />
+  </a>
+</div>
+
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050506,100:18181b&height=120&section=footer" width="100%" alt="footer" />
