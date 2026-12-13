@@ -1,4 +1,4 @@
-<svg width="850" height="260" viewBox="0 0 850 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="850" height="260" viewBox="0 0 850 260" fill="none" xmlns="http:// www.w3.org/2000/svg">
   <defs>
     <filter id="drain-bloom">
       <feGaussianBlur stdDeviation="3" result="blur" />
@@ -12,8 +12,8 @@
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-    <filter id="face-blur">
-      <feGaussianBlur stdDeviation="1.4" />
+    <filter id="manga-grain">
+      <feGaussianBlur stdDeviation="0.8" />
     </filter>
   </defs>
 
@@ -52,6 +52,13 @@
       fill: #80d4ff;
       font-weight: bold;
     }
+    .face-kanji {
+      font-family: serif;
+      font-weight: 900;
+      font-size: 15px;
+      fill: #000000;
+      opacity: 0.85;
+    }
   </style>
 
   <rect x="12" y="15" width="530" height="225" class="drain-box" />
@@ -60,19 +67,38 @@
   <ellipse cx="105" cy="130" rx="85" ry="95" fill="#00e5ff" opacity="0.18" filter="url(#drain-bloom)" />
   <circle cx="430" cy="120" r="105" fill="#7a00ff" opacity="0.22" filter="url(#drain-bloom)" />
 
-  <g transform="translate(22, 25)" filter="url(#face-blur)">
-    <path d="M 22 185 L 15 85 L 30 30 L 65 8 L 108 8 L 142 32 L 155 95 L 145 188 L 122 140 L 114 62 L 54 62 L 44 145 Z" fill="#050811" />
-    <path d="M 48 52 C 42 95, 52 150, 85 154 C 118 150, 128 95, 122 52 C 115 28, 55 28, 48 52 Z" fill="#e6f7ff" filter="url(#drain-bloom)" />
-    <ellipse cx="65" cy="76" rx="14" ry="12" fill="#02040a" />
-    <circle cx="65" cy="76" r="7" fill="#ffffff" />
-    <circle cx="65" cy="76" r="2" fill="#000000" />
-    <ellipse cx="105" cy="76" rx="14" ry="12" fill="#02040a" />
-    <circle cx="105" cy="76" r="7" fill="#ffffff" />
-    <circle cx="105" cy="76" r="2" fill="#000000" />
-    <path d="M 85 80 L 81 104 L 88 104 Z" fill="#0a1020" />
-    <path d="M 48 106 Q 85 152 122 106 Q 85 134 48 106 Z" fill="#050811" />
-    <path d="M 54 111 Q 85 140 116 111" stroke="#ccf2ff" stroke-width="3" stroke-dasharray="3 2" fill="none" />
-    <path d="M 25 40 L 10 120 M 145 40 L 160 120 M 38 15 L 18 80 M 132 15 L 152 80" stroke="#03050a" stroke-width="5" />
+  <g transform="translate(32, 22)" filter="url(#manga-grain)">
+    <rect x="10" y="5" width="125" height="205" fill="#020306" stroke="#4da6ff" stroke-width="1" opacity="0.8" />
+    
+    <path d="M 38 35 C 32 95, 38 175, 72 192 C 106 175, 112 95, 106 35 Z" fill="#f0f4f8" />
+    
+    <path d="M 22 10 L 122 10 L 126 195 L 106 195 L 106 58 L 96 68 L 90 54 L 80 65 L 72 52 L 62 66 L 54 55 L 44 68 L 38 56 L 38 195 L 18 195 Z" fill="#030408" />
+    <path d="M 38 56 L 44 82 L 48 56 M 68 52 L 72 78 L 76 52 M 96 58 L 102 85 L 106 58" fill="#030408" />
+
+    <path d="M 43 72 Q 55 66 66 74 Q 55 80 43 72 Z" fill="#000000" />
+    <circle cx="55" cy="73" r="3" fill="#ffffff" />
+    <circle cx="55" cy="73" r="1.2" fill="#000000" />
+
+    <path d="M 78 74 Q 89 66 101 72 Q 89 80 78 74 Z" fill="#000000" />
+    <circle cx="89" cy="73" r="3" fill="#ffffff" />
+    <circle cx="89" cy="73" r="1.2" fill="#000000" />
+
+    <path d="M 42 78 Q 55 84 65 78 M 79 78 Q 89 84 102 78" stroke="#000000" stroke-width="1.2" fill="none" />
+
+    <path d="M 44 128 C 46 168, 98 168, 100 128 C 85 138, 59 138, 44 128 Z" fill="#050505" stroke="#000000" stroke-width="2" />
+    <path d="M 47 132 C 62 140, 82 140, 97 132 L 94 143 C 80 148, 64 148, 50 143 Z" fill="#ffffff" />
+    <path d="M 50 148 C 64 153, 80 153, 94 148 L 90 157 C 78 161, 66 161, 54 157 Z" fill="#ffffff" />
+    <line x1="56" y1="133" x2="56" y2="158" stroke="#000000" stroke-width="1.5" />
+    <line x1="64" y1="135" x2="64" y2="160" stroke="#000000" stroke-width="1.5" />
+    <line x1="72" y1="136" x2="72" y2="161" stroke="#000000" stroke-width="1.5" />
+    <line x1="80" y1="135" x2="80" y2="160" stroke="#000000" stroke-width="1.5" />
+    <line x1="88" y1="133" x2="88" y2="158" stroke="#000000" stroke-width="1.5" />
+
+    <text x="67" y="92" class="face-kanji">中</text>
+    <text x="67" y="106" class="face-kanji">無</text>
+    <text x="67" y="120" class="face-kanji">体</text>
+    <text x="86" y="102" class="face-kanji" font-size="11">呪</text>
+    <text x="51" y="108" class="face-kanji" font-size="11">霊</text>
   </g>
 
   <text x="24" y="36" class="sys-ice">† 0x1616 // DRAIN_SOUL // 精神崩壊 // 未知错误 †</text>
