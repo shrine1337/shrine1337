@@ -45,7 +45,7 @@
 <br/><br/>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,nodejs,git,github,vscode&perline=4" alt="stack" />
+  <img src="https://skillicons.dev/icons?i=js,html,css,nodejs,git,postman&perline=3" alt="stack" />
 </div>
 
 <br/>
